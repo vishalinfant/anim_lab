@@ -1,16 +1,19 @@
-# anim_lab
+# AnimLab 🎨✨
 
-A new Flutter project.
+**AnimLab** is a personal Flutter app for experimenting with **UI animations, transitions, and interactive layouts**.  
+It’s designed as a playground to showcase Flutter animation skills in a simple, clean, and visually appealing way.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
+- Implicit & explicit animations
+- Dribbble-inspired layouts
+- Playground for trying new animation ideas
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Why This Project?
+- Showcases ability to **translate designs into animated Flutter UI**
+- Demonstrates understanding of **animation principles & responsive design**
+- Highlights **code quality and Flutter best practices**
+- Serves as a **playground for testing new Flutter animation ideas**
