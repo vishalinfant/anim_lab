@@ -1,6 +1,8 @@
 import 'package:anim_lab/shared_widgets/info_fab.dart';
 import 'package:anim_lab/shared_widgets/info_icon.dart';
+import 'package:anim_lab/utils/routes/route_names.dart';
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 import '../shared_widgets/info_bottom_sheet.dart';
 
@@ -35,7 +37,7 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
           curve: Curves.easeInOut,
         ));
     _btnScaleAnimation =
-        Tween<double>(begin: 1.0, end: 0.9).animate(CurvedAnimation(
+        Tween<double>(begin: 1.0, end: 0.7).animate(CurvedAnimation(
           parent: _btnController,
           curve: Curves.easeOut,
         ));
@@ -208,7 +210,7 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
                     ),
                   ),
                   onPressed: () {
-
+                    context.go(RouteNames.dashboard);
                   },
                   child: const Text(
                     "Continue",

@@ -33,7 +33,7 @@ class InfoBottomSheet extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
-                  onPressed: onPressed,
+                  onPressed: () => onPressed,
                   child: Text(buttonText ?? ""),
                 ),
               ),
